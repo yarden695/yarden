@@ -1,0 +1,6 @@
+{
+  "crons": [
+    { "path": "/api/cron-prefetch", "schedule": "0 3 * * *" },
+    { "path": "/api/cron-settlement", "schedule": "0 4 * * *" }
+  ]
+}
